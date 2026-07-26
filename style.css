@@ -48,7 +48,6 @@ body::before {
     bottom: 0;
 }
 
-/*formatação container */
 .container__informacoes {
     flex: 1;
     padding: 3rem;
